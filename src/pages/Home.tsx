@@ -29,7 +29,7 @@ const Home = () => {
       <section className="bg-gradient-to-b from-primary/10 to-background py-20">
         <div className="container">
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-5xl font-bold mb-6">Welcome to MiniShop</h1>
+            <h1 className="text-5xl font-bold mb-6">Welcome to ShoppingCart</h1>
             <p className="text-xl text-muted-foreground mb-8">
               Discover amazing products at unbeatable prices
             </p>

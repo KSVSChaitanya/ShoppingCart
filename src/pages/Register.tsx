@@ -33,7 +33,7 @@ const Register = () => {
     if (success) {
       toast({
         title: "Account created!",
-        description: "Welcome to MiniShop.",
+        description: "Welcome to ShoppingCart.",
       });
       navigate('/');
     } else {
